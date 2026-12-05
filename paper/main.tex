@@ -17,11 +17,11 @@
 \setlength{\emergencystretch}{1.2em}
 \title{A base-two iterated-logarithm bound\\for Hadamard orders}
 \author{Jeffery Kline}
-\date{Draft of December 5, 2026}
+\date{Version 0.1.0, 5 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-For every positive odd integer $q$, we prove $\tau(q)\le C\,2^{\ls q}$, improving Kolpakov's $C\,3^{\ls q}$ bound for the least $e\ge0$ giving a real Hadamard matrix of order $2^eq$. We use Dirichlet GRH, for which Alp\"oge gave a Lean proof with independent verification recorded by Sutherland. A ternary sum covers every target at the root. Below it we exclude the exceptional primes from each succeeding pair of summands. For $0<\eta\le1/2$, forbid any set of primes with counting function at most $z^{1-\eta}$ and no member up to a cutoff depending only on $\eta$. For sufficiently large $X$ in terms of $\eta$, all but $O(X^{1-\rho\eta/8})$ primes in $[X/2,X]$ admit $\gg\Psi(X,y)^2/X$ ordered representations by two $y$-smooth summands avoiding the set. Here $\rho=10^{-4}$, $y=(\log X)^{\lceil A/\eta\rceil}$, and $\Psi$ counts smooth integers. The base two is sharp for the uniform certificates defined here that charge each child in full.
+Let $\tau(q)$ be the least $e\ge0$ for which a real Hadamard matrix of order $2^eq$ exists. Assuming Dirichlet GRH, we prove $\tau(q)\le C\,2^{\ls q}$ for every positive odd $q$, where $\ls$ is the iterated logarithm. This improves Kolpakov's bound $C\,3^{\ls q}$. Dirichlet GRH has a Lean proof by Alp\"oge, with independent checks recorded by Sutherland. Kolpakov writes every integer as a sum of three smooth integers at each level of a recursion. We need three summands only at the root. Below it each input is a prime, and two summands suffice, provided their prime factors avoid the primes for which the previous level failed. The new input is a binary theorem. Fix $0<\eta\le1/2$ and forbid any set of primes with at most $z^{1-\eta}$ members up to $z$ and none below a cutoff depending on $\eta$. Then for $X$ large in terms of $\eta$, all but $O(X^{1-c\eta})$ primes in $[X/2,X]$ are sums of two $(\log X)^{K}$-smooth integers with no forbidden factor. Each of these primes has at least a constant times the average number of such representations. Here $c$ is absolute and $K$ depends only on $\eta$. Base two is optimal for the recursive certificates of Section~5, which pay the full cost of every summand.
 \end{abstract}
 
 \section{Hadamard orders and smooth sums}
