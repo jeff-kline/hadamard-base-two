@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.1.0 release candidate, 5 December 2026.** Independent expert review is pending. [Candidate status](ADMISSION.md)
+**Status: version 0.1.0 admitted 5 December 2026.** Independent expert review is pending. [Tagged preprint](https://github.com/jeff-kline/hadamard-base-two/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24873383) · [All versions](https://doi.org/10.5281/zenodo.24873382) · [Admission record](ADMISSION.md)
 
 For odd $q$, let $\tau(q)$ be the fewest times $q$ must be doubled to obtain the order of a real Hadamard matrix. Assuming Dirichlet GRH, we prove $\tau(q)\leq C\cdot 2^{\log^* q}$ for every positive odd $q$, where $\log^* q$ counts the base-two logarithms needed to bring $q$ down to 2. This improves Kolpakov's bound $C\cdot 3^{\log^* q}$. Dirichlet GRH has a Lean proof by Alpöge, with independent checks recorded by Sutherland. Kolpakov writes every integer as a sum of three smooth integers at each level of a recursion. We need three summands only at the root. Below it each input is a prime, and two summands suffice, provided their prime factors avoid the primes for which the previous level failed. The new input is a binary theorem. After forbidding any sufficiently thin set of primes, all primes in $[X/2,X]$ outside an exceptional set of power-saving size are sums of two integers with no forbidden factor and no prime factor above a fixed power of $\log X$. Base two is optimal for the recursive certificates of Section 5, which pay the full cost of every summand.
 
@@ -38,6 +38,8 @@ Run `make paper` to rebuild the paper. AI assisted with the mathematics, checks 
 
 The repository is licensed under GPL-3.0-only.
 
-## Candidate and stewardship
+## Citation
 
-Version 0.1.0 is a release candidate; no DOI has been assigned yet. [Candidate status](ADMISSION.md) · [Citation metadata](CITATION.cff) · [Corrections](CORRECTIONS.md)
+Jeffery Kline. *A base-two iterated-logarithm bound for Hadamard orders*. Version 0.1.0, 5 December 2026. [DOI 10.5281/zenodo.24873383](https://doi.org/10.5281/zenodo.24873383)
+
+[Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)

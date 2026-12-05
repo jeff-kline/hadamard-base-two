@@ -3,6 +3,8 @@ message: "Please cite the version DOI of the release you use."
 title: "A base-two iterated-logarithm bound for Hadamard orders"
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.24873383"
+date-released: 2026-12-05
 authors:
   - family-names: Kline
     given-names: Jeffery
