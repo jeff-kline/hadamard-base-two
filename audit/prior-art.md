@@ -31,3 +31,15 @@ For sharpness, searches included signed smooth summands, S-unit representation l
 | GitHub | Repository search for “hadamard pushed:>=2026-12-04” with limit 60. Screened names and descriptions for new all-odd bounds. Recovered the square-root and subpower predecessors and Kolpakov's Butson towers. Search is metadata-driven. [Public repository search](https://github.com/search?q=hadamard+pushed%3A%3E%3D2026-12-04&type=repositories) |
 
 The cross-index searches used “Hadamard orders”, “doublings”, “odd part”, “base two”, “iterated logarithm”, Kolpakov's title and identifier, “almost all primes/integers”, “two smooth summands”, “forbidden primes”, “exceptional set”, “polylogarithmic”, “sommes de deux entiers friables”, and signed smooth representations. Scope is public and indexed work. The search did not cover every abstract or every language, subscriber-only MathSciNet, or unpublished material. The older unpublished Smith manuscript on gaps was not inspected. A gap result alone would not settle a bound for a prescribed odd part. [Brent–Osborn–Smith, Section 2](https://maths-people.anu.edu.au/brent/pd/rpb253.pdf#page=4)
+
+## Pre-publication rescan, 5 December 2026
+
+Run by the root agent before the repository became public. Positive controls hit: Kolpakov's Hexagon record and both of the author's earlier repositories.
+
+- Hexagon all-submissions RSS feed (50 items, 01:15–18:16 GMT on 5 December): three Hadamard titles, namely Kolpakov's base-three record (v2; no v3 exists), the partial-Hadamard counting paper 2612.00499 and the circulant survey 2612.00493. Hexagon searches for "Hadamard", "iterated logarithm", "smooth summands" and "Kolpakov" returned no other related record.
+- aiXiv search "Hadamard": the Kolpakov crosspost 2612.01890, fixed-order records (668 and the order list 2611.02032) and the survey 2610.02075. None concerns uniform bounds on the exponent.
+- arXiv API, newest first: all:Hadamard (latest 12), all:"smooth numbers", all:friable, and abstracts with "sum of two" and smooth (latest 6 each). No related result.
+- Zenodo records API, title Hadamard, most recent 10: fixed-order, survey and unrelated records.
+- GitHub: `gh search repos hadamard --updated ">=2026-12-04"` (30 results) and `gh search code` for "Kolpakov Hadamard" and for "iterated logarithm" Hadamard. The only hit naming Kolpakov concerns his constructions of individual orders (OpenProblemsInNLA FR-08). No repository states a base-two or other uniform exponent bound beyond Kolpakov's.
+
+No result supersedes or anticipates the base-two bound or the filter as stated. Priority remains provisional and bounded to these sources.
