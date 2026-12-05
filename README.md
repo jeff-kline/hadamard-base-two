@@ -36,7 +36,7 @@ The bound is asymptotic and its constant $C$ is not computed. Only the binary fi
 
 Run `make paper` to rebuild the paper. AI assisted with the mathematics, checks and exposition under the author's direction. Three fresh Codex agents checked the manuscript against the cited theorems; these are same-platform AI checks, not peer review. The audit inspected the formal GRH statements and Sutherland's verification record without rebuilding the Lean proof. [GRH verification record](https://math.mit.edu/~drew/grh/)
 
-The repository is licensed under GPL-3.0-only.
+The repository is licensed under GPL-3.0-only. The paper itself (`paper/main.tex` and `paper/main.pdf`) is also available under CC BY 4.0.
 
 ## Citation
 
