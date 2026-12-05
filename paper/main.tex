@@ -31,7 +31,7 @@ A real Hadamard matrix has entries $\pm1$ and satisfies $HH^{\mathsf T}=nI_n$ at
 Assume Dirichlet GRH. There is an absolute constant $C$ such that every positive odd integer $q$ satisfies $\tau(q)\le C\,2^{\ls q}$.
 \end{theorem}
 
-Seberry Wallis proved finiteness for every odd $q$. Craigen, Livinskyi, and Du and Jiang obtained progressively smaller logarithmic bounds. Mark passed below logarithmic growth using sparse sums of Golay lengths. The next two bounds used products of complementary sequences and recursive sums of polynomial matrices. The table gives selected uniform estimates, with $L=\log_2 q$ and $\ell=\log_2 L$ for large $q$.
+Seberry Wallis proved finiteness for every odd $q$. Craigen, Livinskyi, and Du and Jiang obtained progressively smaller logarithmic bounds. Mark passed below logarithmic growth using sparse sums of Golay lengths. Kline then used recursive sums of polynomial matrices to reach a bound below every fixed power of $\log q$, with explicit constants. The table gives selected uniform estimates, with $L=\log_2 q$ and $\ell=\log_2 L$ for large $q$.
 
 \begin{center}
 \small
@@ -45,8 +45,7 @@ Craigen et al. (1997) \cite{chk} & $(2/5)L+O(1)$ & none & yes\\
 Livinskyi (2012) \cite[Thm.~5.4]{liv} & $(3/13)L+O(1)$ & none & yes\\
 Du and Jiang (2024) \cite{du} & $6\lfloor L/40\rfloor+10$ & none & yes\\
 Mark (2026) \cite{mark} & $O(L/\ell)$ & none & not stated\\
-Kline (2026), square-root bound \cite{kline-sqrt} & $O(\sqrt{L/\ell})$ & none & not stated\\
-Kline (2026), subpower bound \cite{kline-sub} & $2^{26\sqrt{\ell}}$ & none & yes, $q\ge4$\\
+Kline (2026) \cite{kline-sub} & $2^{26\sqrt{\ell}}$ & none & yes, $q\ge4$\\
 Kolpakov \cite{kol} & $C\,3^{\ls q}$ & none & $C$ unspecified\\
 Theorem~\ref{th:had} & $C\,2^{\ls q}$ & Dirichlet GRH & $C$ unspecified\\
 \hline
@@ -246,7 +245,6 @@ AI assisted with the proof development, source checks and exposition. Three fres
 \bibitem{howe} W.~Howe, G.~Huffman, J.~Kohlmeyer and L.~Kruer, \href{https://hexagonmath.org/2611.00787v1}{Two smooth summands for every large integer}, Hexagon 2611.00787v1 (2026).
 \bibitem{jain} S.~Jain, \href{https://arxiv.org/abs/2611.21136}{Sums of integers with small prime factors}, arXiv:2611.21136 (2026).
 \bibitem{jensen} J.~L.~Jensen, \href{https://arxiv.org/abs/0706.1720}{Correction of paper published in J. Combinatorial Theory 21, 1976: On the Existence of Hadamard Matrices}, arXiv:0706.1720 (2007).
-\bibitem{kline-sqrt} J.~Kline, \href{https://doi.org/10.5281/zenodo.24842654}{Hadamard orders $2^t m$ with $t=O(\sqrt{\log m/\log\log m})$}, Zenodo, v0.1.0 (2026).
 \bibitem{kline-sub} J.~Kline, \href{https://doi.org/10.5281/zenodo.24867900}{A subpower bound on the doublings needed for Hadamard orders}, Zenodo, v0.2.1 (2026).
 \bibitem{kol} A.~Kolpakov, \href{https://hexagonmath.org/pdf/2612.00445v2}{Hadamard orders in short intervals}, Hexagon 2612.00445v2, December 4, 2026.
 \bibitem{ls} J.~C.~Lagarias and K.~Soundararajan, \href{https://arxiv.org/abs/1102.4911}{Counting smooth solutions to the equation $A+B=C$}, \emph{Proc. Lond. Math. Soc.} (3) \textbf{104} (2012), 770--798.
