@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Private preprint for author review."
+title: "A base-two iterated-logarithm bound for Hadamard orders"
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+license: GPL-3.0-only
+repository-code: "https://github.com/jeff-kline/hadamard-base-two"
+abstract: >-
+  Under Dirichlet GRH the least number of doublings required for every positive odd integer to give a real Hadamard order is at most an absolute constant times two raised to its iterated logarithm. The paper proves a quantitative binary filter for smooth summands and a matching lower bound for the specified recursive certificates.
