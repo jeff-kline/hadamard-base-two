@@ -1,6 +1,7 @@
 \documentclass[10pt]{article}
-\input{glyphtounicode}
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}\pdfgentounicode=1
+\fi
 \usepackage[expansion=false]{microtype}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[letterpaper,hmargin=1in,top=0.84in,bottom=0.86in]{geometry}
