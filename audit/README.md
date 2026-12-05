@@ -37,3 +37,12 @@ The abstract now gives the exceptional exponent and the formal GRH provenance. T
 The four theorem/lemma environments and the signed certificate definition compare byte-for-byte across these source revisions. Initial report digests before proof access were d8aacb0f… (filter), 58f48872… (tower) and bf934989… (sharpness). Each proof report contains its corresponding full initial digest.
 
 The revised PDF has seven pages with 28 embedded Type 1 fonts, each with a Unicode map. The original bitmap section-sign font was eliminated by spelling out section citations. The manual page break was removed. The build ran pdfLaTeX with SOURCE_DATE_EPOCH=1796490000 and FORCE_SOURCE_DATE=1. The final two passes produced identical PDF bytes. The log had no overfull boxes or unresolved references. The table and all seven rendered pages were inspected. Text extraction retained “Jeffery”, “coefficients”, “Alpöge” and “Sárközy” after canonical Unicode normalization. Publication, archival and tagging were outside this manuscript audit.
+
+## Bibliography revision, 5 December 2026
+
+The nine external sources in the historical table now have numbered citations. The table note cites Jensen's correction, and the discussion of the unconditional minor-arc estimates cites Fouvry and Tenenbaum. The abstract, theorem and lemma statements, and proofs compare byte for byte with the [manuscript at the close of the proof audit](https://github.com/jeff-kline/hadamard-base-two/blob/489e4518e6a37aa274561142b5cf279c0301748e/paper/main.tex). All 19 bibliography entries are cited. The revised seven-page PDF builds with resolved references and embedded Type 1 fonts.
+
+| Artifact | SHA-256 |
+|---|---|
+| Source after bibliography revision | 2cbe686e815f28e83833dda99db6e1eefbb20fb72e483d2e91fdf0f18e053232 |
+| PDF after bibliography revision | c1440d6fdb95657df173b2c6407f0bba92613d0fd9720dfcada0b5ae5311405a |

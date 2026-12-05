@@ -39,24 +39,24 @@ Seberry Wallis proved finiteness for every odd $q$. Craigen, Livinskyi, and Du a
 \hline
 Source & Upper bound on $\tau(q)$ & Hypothesis & Numerical bound?\\
 \hline
-\href{https://doi.org/10.1016/0097-3165(76)90062-5}{Seberry Wallis (1976)} & finite & none & see below\\
-\href{https://doi.org/10.1016/0097-3165(95)90002-0}{Craigen (1995), Thm.~9} & $(2/3)L+O(1)$ & none & yes\\
-\href{https://onlinelibrary.wiley.com/doi/abs/10.1002/\%28SICI\%291520-6610\%281997\%295\%3A5\%3C319\%3A\%3AAID-JCD1\%3E3.0.CO\%3B2-I}{Craigen, Holzmann and Kharaghani (1997)} & $(2/5)L+O(1)$ & none & yes\\
-\href{https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/46d98169-d70f-4d13-b3c7-a657d0ce68e2/content}{Livinskyi (2012), Thm.~5.4} & $(3/13)L+O(1)$ & none & yes\\
-\href{https://arxiv.org/abs/2401.15381}{Du and Jiang (2024)} & $6\lfloor L/40\rfloor+10$ & none & yes\\
-\href{https://aixiv.online/abs/2611.00465}{Mark (2026)} & $O(L/\ell)$ & none & not stated\\
-\href{https://doi.org/10.5281/zenodo.24842654}{Kline (2026), square-root bound} & $O(\sqrt{L/\ell})$ & none & not stated\\
-\href{https://doi.org/10.5281/zenodo.24867900}{Kline (2026), subpower bound} & $2^{26\sqrt{\ell}}$ & none & yes, $q\ge4$\\
+Seberry Wallis (1976) \cite{wallis} & finite & none & see below\\
+Craigen (1995) \cite[Thm.~9]{craigen} & $(2/3)L+O(1)$ & none & yes\\
+Craigen et al. (1997) \cite{chk} & $(2/5)L+O(1)$ & none & yes\\
+Livinskyi (2012) \cite[Thm.~5.4]{liv} & $(3/13)L+O(1)$ & none & yes\\
+Du and Jiang (2024) \cite{du} & $6\lfloor L/40\rfloor+10$ & none & yes\\
+Mark (2026) \cite{mark} & $O(L/\ell)$ & none & not stated\\
+Kline (2026), square-root bound \cite{kline-sqrt} & $O(\sqrt{L/\ell})$ & none & not stated\\
+Kline (2026), subpower bound \cite{kline-sub} & $2^{26\sqrt{\ell}}$ & none & yes, $q\ge4$\\
 Kolpakov \cite{kol} & $C\,3^{\ls q}$ & none & $C$ unspecified\\
 Theorem~\ref{th:had} & $C\,2^{\ls q}$ & Dirichlet GRH & $C$ unspecified\\
 \hline
 \end{tabular}
 \end{center}
-\noindent The last column records whether the source gives a numerical sufficient exponent at the stated rate. \href{https://arxiv.org/abs/0706.1720}{Jensen} identified a gap in the proof of Seberry Wallis's printed logarithmic estimate. We use only her finiteness theorem in the comparison.
+\noindent The last column records whether the source gives a numerical sufficient exponent at the stated rate. Jensen \cite{jensen} identified a gap in the proof of Seberry Wallis's printed logarithmic estimate. We use only her finiteness theorem in the comparison.
 
 Kolpakov \cite[Theorem~1]{kol} represents every large integer as a sum of three smooth integers at each recursive level. Only the root must handle an arbitrary integer. The inputs below it are primes dividing the summands, and we can choose a representation that avoids the primes for which the preceding binary step failed. This changes the width charge from three children to two throughout the recursion below the root. By doubling, the theorem also gives a Hadamard order in $(x,x+2^{O(2^{\ls x})}]$ for every sufficiently large $x$. Indeed, with $E=\lceil C2^{\ls(2x)}\rceil$ the first multiple of $2^E$ above $x$ has odd part at most $2x$ and can be realized by doubling.
 
-Lagarias and Soundararajan \cite{ls} assume the Riemann hypothesis for $\zeta(s)$ and GRH for Dirichlet $L$-functions. Their GRH-dependent approximation on the major arcs supplies the common main term at each reduced numerator. We also use their minor-arc bound. Harper's estimate together with Fouvry and Tenenbaum's gives an unconditional alternative there. The unconditional major-arc estimates used in Harper's three-variable count cover a shorter range of denominators \cite[Theorem~1 and Section~2.2]{harper}. For the formal statements and the independent checks of the GRH input see \cite{alp,suth}.
+Lagarias and Soundararajan \cite{ls} assume the Riemann hypothesis for $\zeta(s)$ and GRH for Dirichlet $L$-functions. Their GRH-dependent approximation on the major arcs supplies the common main term at each reduced numerator. We also use their minor-arc bound. The estimates of Harper \cite{harper} and Fouvry and Tenenbaum \cite{ft} give an unconditional alternative on the minor arcs. The unconditional major-arc estimates used in Harper's three-variable count cover a shorter range of denominators \cite[Theorem~1 and Section~2.2]{harper}. For the formal statements and the independent checks of the GRH input see \cite{alp,suth}.
 
 Write $P^+(n)$ for the largest prime factor of $n$, with $P^+(1)=1$, and $\Psi(X,y)=\#\{n\le X:P^+(n)\le y\}$. For a set of primes $\B$, let $\B(z)=\#(\B\cap[1,z])$. A pair is \emph{allowed} if neither member has a prime factor in $\B$. In the analytic estimates $\log$ denotes the natural logarithm.
 
@@ -232,15 +232,27 @@ The lower bound concerns the worst cost of a uniform certificate. Its proof uses
 \paragraph{Verification and assistance.}
 AI assisted with the proof development, source checks and exposition. Three fresh Codex agents first tested statements in isolation, then checked the manuscript against the cited results. One checked the binary filter, one the ternary root and packet recursion, and one the signed certificate theorem including its multiplier menu. A Codex coordinator reviewed their findings and checked the interfaces. These checks used the same AI platform. No independent human expert has reviewed the proof. We inspected the GRH statements and verification record without rebuilding the Lean development.
 
-\begin{thebibliography}{9}
-\bibitem{bs} A.~Balog and A.~S\'ark\"ozy, \href{https://real-j.mtak.hu/5485/1/StudScientMath_19.pdf\#page=83}{On sums of integers having small prime factors, II}, \emph{Studia Sci. Math. Hungar.} \textbf{19} (1984), 81--88.
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.5pt}
 \bibitem{alp} L.~Alp\"oge, \href{https://alpo.ge/remark.pdf}{announcement of a formal proof of RH and Dirichlet GRH}, November 2026. See also the \href{https://github.com/leanprover-community/riemann-hypothesis/blob/main/src/Statements.lean}{formal theorem statements}.
+\bibitem{bs} A.~Balog and A.~S\'ark\"ozy, \href{https://real-j.mtak.hu/5485/1/StudScientMath_19.pdf\#page=83}{On sums of integers having small prime factors, II}, \emph{Studia Sci. Math. Hungar.} \textbf{19} (1984), 81--88.
+\bibitem{craigen} R.~Craigen, \href{https://doi.org/10.1016/0097-3165(95)90002-0}{Signed groups, sequences, and the asymptotic existence of Hadamard matrices}, \emph{J. Combin. Theory Ser. A} \textbf{71} (1995), 241--254.
+\bibitem{chk} R.~Craigen, W.~H.~Holzmann and H.~Kharaghani, \href{https://onlinelibrary.wiley.com/doi/abs/10.1002/\%28SICI\%291520-6610\%281997\%295\%3A5\%3C319\%3A\%3AAID-JCD1\%3E3.0.CO\%3B2-I}{On the asymptotic existence of complex Hadamard matrices}, \emph{J. Combin. Des.} \textbf{5} (1997), 319--327.
 \bibitem{ds} S.~Drappeau and X.~Shao, \href{https://arxiv.org/abs/1602.07885}{Weyl sums, mean value estimates, and Waring's problem with friable numbers}, \emph{Acta Arith.} \textbf{176} (2016), 249--299.
+\bibitem{du} C.~Du and Y.~Jiang, \href{https://arxiv.org/abs/2401.15381}{Golay complementary sequences of arbitrary length and asymptotic existence of Hadamard matrices}, arXiv:2401.15381 (2024).
+\bibitem{ft} \'E.~Fouvry and G.~Tenenbaum, \href{https://doi.org/10.1112/plms/s3-63.3.449}{Entiers sans grand facteur premier en progressions arithm\'etiques}, \emph{Proc. Lond. Math. Soc.} (3) \textbf{63} (1991), 449--494.
 \bibitem{harper} A.~J.~Harper, \href{https://arxiv.org/abs/1408.1662}{Minor arcs, mean values, and restriction theory for exponential sums over smooth numbers}, \emph{Compos. Math.} \textbf{152} (2016), 1121--1158.
 \bibitem{howe} W.~Howe, G.~Huffman, J.~Kohlmeyer and L.~Kruer, \href{https://hexagonmath.org/2611.00787v1}{Two smooth summands for every large integer}, Hexagon 2611.00787v1 (2026).
 \bibitem{jain} S.~Jain, \href{https://arxiv.org/abs/2611.21136}{Sums of integers with small prime factors}, arXiv:2611.21136 (2026).
+\bibitem{jensen} J.~L.~Jensen, \href{https://arxiv.org/abs/0706.1720}{Correction of paper published in J. Combinatorial Theory 21, 1976: On the Existence of Hadamard Matrices}, arXiv:0706.1720 (2007).
+\bibitem{kline-sqrt} J.~Kline, \href{https://doi.org/10.5281/zenodo.24842654}{Hadamard orders $2^t m$ with $t=O(\sqrt{\log m/\log\log m})$}, Zenodo, v0.1.0 (2026).
+\bibitem{kline-sub} J.~Kline, \href{https://doi.org/10.5281/zenodo.24867900}{A subpower bound on the doublings needed for Hadamard orders}, Zenodo, v0.2.1 (2026).
 \bibitem{kol} A.~Kolpakov, \href{https://hexagonmath.org/pdf/2612.00445v2}{Hadamard orders in short intervals}, Hexagon 2612.00445v2, December 4, 2026.
 \bibitem{ls} J.~C.~Lagarias and K.~Soundararajan, \href{https://arxiv.org/abs/1102.4911}{Counting smooth solutions to the equation $A+B=C$}, \emph{Proc. Lond. Math. Soc.} (3) \textbf{104} (2012), 770--798.
+\bibitem{liv} I.~Livinskyi, \href{https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/46d98169-d70f-4d13-b3c7-a657d0ce68e2/content}{Asymptotic existence of Hadamard matrices}, M.Sc. thesis, University of Manitoba (2012).
+\bibitem{mark} J. Mark, \href{https://aixiv.online/abs/2611.00465}{Sparse multi-base representations and asymptotic existence of Hadamard matrices}, aiXiv:2611.00465 (2026).
+\bibitem{wallis} J. Seberry Wallis, \href{https://doi.org/10.1016/0097-3165(76)90062-5}{On the existence of Hadamard matrices}, J. Combin. Theory Ser. A 21 (1976), 188--195.
 \bibitem{suth} A.~V.~Sutherland, \href{https://math.mit.edu/~drew/grh/}{RH Lean proof: verification files}, November 2026.
 \end{thebibliography}
 \end{document}
